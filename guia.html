@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Como Usar - ImportaCerto 🇧🇷</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            line-height: 1.6;
+            color: #333;
+        }
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding: 30px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border-radius: 12px;
+        }
+        .section {
+            margin-bottom: 30px;
+            padding: 25px;
+            background: #f8f9fa;
+            border-radius: 8px;
+            border-left: 4px solid #667eea;
+        }
+        .example {
+            background: #e8f5e8;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 15px 0;
+        }
+        .warning {
+            background: #fff3cd;
+            padding: 15px;
+            border-radius: 8px;
+            border-left: 4px solid #ffc107;
+            margin: 15px 0;
+        }
+        a {
+            color: #667eea;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+        code {
+            background: #f1f3f4;
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-family: 'Courier New', monospace;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>🇧🇷 ImportaCerto - Guia Completo</h1>
+        <p>Tudo que você precisa saber para usar a calculadora</p>
+        <p><a href="index.html" style="color: white; text-decoration: underline;">← Voltar para a Calculadora</a></p>
+    </div>
+
+    <div class="section">
+        <h2>📖 Como Usar a Calculadora</h2>
+        
+        <h3>Passo 1: Valor dos Produtos</h3>
+        <p>Digite o valor total dos produtos que você está comprando <strong>em dólares americanos (USD)</strong>. Este é o valor que aparece no site da loja, sem frete.</p>
+        
+        <div class="example">
+            <strong>Exemplo:</strong> Se você está comprando roupas que custam $35.99 + $9.01, digite <code>45.00</code>
+        </div>
+
+        <h3>Passo 2: Frete e Seguro</h3>
+        <p>Digite o valor do frete e seguro <strong>em dólares (USD)</strong>. Geralmente é mostrado no checkout da loja.</p>
+        
+        <div class="example">
+            <strong>Exemplo:</strong> Se o frete custa $4.99, digite <code>5.00</code>
+        </div>
+
+        <h3>Passo 3: Cotação do Dólar</h3>
+        <p>A calculadora vem com uma cotação padrão, mas você pode ajustar para:</p>
+        <ul>
+            <li>A cotação do seu cartão de crédito</li>
+            <li>A cotação do dia da compra</li>
+            <li>Uma estimativa mais conservadora</li>
+        </ul>
+        
+        <div class="example">
+            <strong>Dica:</strong> Cartões de crédito costumam usar uma cotação 2-4% acima da cotação comercial
+        </div>
+
+        <h3>Passo 4: Calcular</h3>
+        <p>Clique no botão <strong>"CALCULAR CUSTO FINAL"</strong> ou pressione Enter em qualquer campo.</p>
+    </div>
+
+    <div class="section">
+        <h2>💰 Entendendo os Impostos</h2>
+        
+        <h3>Imposto de Importação (Federal)</h3>
+        <p><strong>Até US$ 50:</strong> 20% sobre o valor total (produtos + frete)</p>
+        <p><strong>Acima de US$ 50:</strong> 60% com desconto de US$ 20</p>
+        
+        <h3>ICMS (Estadual)</h3>
+        <p>17% calculado "por dentro" - isso significa que o próprio imposto entra na base de cálculo, tornando a alíquota efetiva maior.</p>
+        
+        <div class="warning">
+            <strong>⚠️ Importante:</strong> Alguns estados têm alíquotas diferentes. Esta calculadora usa a alíquota padrão de 17%.
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>🎯 Exemplos Práticos</h2>
+        
+        <h3>Exemplo 1: Compra Pequena (Shein, AliExpress)</h3>
+        <div class="example">
+            <strong>Cenário:</strong> Roupas de $40 + $8 de frete<br>
+            <strong>Valor Aduaneiro:</strong> US$ 48 (abaixo de $50)<br>
+            <strong>Imposto de Importação:</strong> 20%<br>
+            <strong>Resultado típico:</strong> ~R$ 330 (cotação R$ 5,50)
+        </div>
+
+        <h3>Exemplo 2: Compra Média (Eletrônicos)</h3>
+        <div class="example">
+            <strong>Cenário:</strong> Smartphone de $200 + $15 de frete<br>
+            <strong>Valor Aduaneiro:</strong> US$ 215 (acima de $50)<br>
+            <strong>Imposto de Importação:</strong> 60% - US$ 20<br>
+            <strong>Resultado típico:</strong> ~R$ 1.850 (cotação R$ 5,50)
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>❓ Perguntas Frequentes</h2>
+        
+        <h3>A calculadora está atualizada?</h3>
+        <p>Sim! Está baseada nas regras do Remessa Conforme vigentes em Agosto de 2025.</p>
+        
+        <h3>Posso usar para qualquer valor?</h3>
+        <p>Esta calculadora é válida apenas para compras até <strong>US$ 3.000</strong>. Acima desse valor, outras regras se aplicam.</p>
+        
+        <h3>O valor final é exato?</h3>
+        <p>O cálculo segue as regras oficiais, mas o valor final pode variar devido a:</p>
+        <ul>
+            <li>Flutuações na cotação do dólar</li>
+            <li>Diferenças na alíquota de ICMS por estado</li>
+            <li>Arredondamentos dos órgãos fiscais</li>
+        </ul>
+        
+        <h3>Preciso declarar a compra?</h3>
+        <p>No programa Remessa Conforme, a própria transportadora ou correios fazem a declaração. Você recebe uma notificação para pagamento dos impostos.</p>
+        
+        <div class="warning">
+            <strong>⚠️ Importante:</strong> Esta calculadora é uma ferramenta de estimativa. Para informações oficiais, consulte sempre a Receita Federal.
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>🔗 Links Úteis</h2>
+        <ul>
+            <li><a href="http://receita.economia.gov.br" target="_blank">Receita Federal do Brasil</a></li>
+            <li><a href="https://www.bcb.gov.br" target="_blank">Banco Central - Cotações</a></li>
+            <li><a href="index.html">← Voltar para a Calculadora</a></li>
+        </ul>
+    </div>
+
+    <footer style="text-align: center; padding: 40px 0; color: #666;">
+        <p><strong>ImportaCerto © 2025</strong><br>
+        Desenvolvido para ajudar você a importar com segurança</p>
+    </footer>
+</body>
+</html>

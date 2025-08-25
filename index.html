@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ImportaCerto 🇧🇷 - Calculadora de Importação</title>
+    <meta name="description" content="Calcule o custo final da sua compra internacional sem surpresas. Atualizado para as regras de Agosto/2025 do Remessa Conforme.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <!-- Cabeçalho -->
+        <header class="header">
+            <h1 class="title">Calculadora ImportaCerto 🇧🇷</h1>
+            <p class="subtitle">Saiba o custo final da sua compra internacional sem surpresas. Atualizado para as regras de Agosto/2025 do Remessa Conforme.</p>
+        </header>
+
+        <!-- Formulário de Entrada -->
+        <div class="calculator-form">
+            <div class="form-section">
+                <h2 class="section-title">1. Insira os valores em DÓLAR (USD)</h2>
+                
+                <div class="input-group">
+                    <label for="valor-produtos">Valor dos Produtos (USD):</label>
+                    <input type="number" id="valor-produtos" placeholder="45.00" step="0.01" min="0" max="3000">
+                </div>
+                
+                <div class="input-group">
+                    <label for="valor-frete">Valor do Frete e Seguro (USD):</label>
+                    <input type="number" id="valor-frete" placeholder="5.00" step="0.01" min="0">
+                </div>
+            </div>
+
+            <div class="form-section">
+                <h2 class="section-title">2. Verifique a cotação do Dólar</h2>
+                
+                <div class="input-group">
+                    <label for="cotacao-dolar">Cotação do Dólar (R$):</label>
+                    <input type="number" id="cotacao-dolar" value="5.42" step="0.01" min="0">
+                    <small class="input-help">Usamos uma cotação atual, mas você pode ajustar para a cotação do seu cartão</small>
+                </div>
+            </div>
+
+            <button type="button" class="btn-calcular" onclick="calcularCustoFinal()">
+                CALCULAR CUSTO FINAL
+            </button>
+        </div>
+
+        <!-- Seção de Resultados -->
+        <div id="resultado" class="resultado" style="display: none;">
+            <h2 class="section-title">Resultado do Cálculo:</h2>
+            
+            <div class="valor-aduaneiro">
+                <h3>Valor Aduaneiro (Produtos + Frete):</h3>
+                <p id="valor-aduaneiro-display"></p>
+            </div>
+
+            <div class="detalhamento">
+                <h3>Detalhamento dos Impostos:</h3>
+                <div class="imposto-item">
+                    🔹 <strong>Imposto de Importação:</strong>
+                    <span id="imposto-importacao"></span>
+                </div>
+                <div class="imposto-item">
+                    🔹 <strong>ICMS (17%):</strong>
+                    <span id="icms"></span>
+                </div>
+                <div class="total-impostos">
+                    💰 <strong>Total em Impostos:</strong>
+                    <span id="total-impostos"></span>
+                </div>
+            </div>
+
+            <div class="valor-final">
+                <h2>VALOR FINAL DA SUA COMPRA:</h2>
+                <div class="valor-final-valor" id="valor-final"></div>
+                <p class="valor-final-descricao">(Valor dos Produtos + Frete + Todos os Impostos)</p>
+            </div>
+
+            <div class="regra-aplicada">
+                <small>Regra aplicada: <span id="regra"></span></small>
+            </div>
+        </div>
+
+        <!-- Aviso sobre limites -->
+        <div class="aviso">
+            <p><strong>⚠️ Importante:</strong> Esta calculadora é válida para compras até US$ 3.000. Valores acima deste limite têm regras diferentes de tributação.</p>
+            <p style="margin-top: 15px;"><a href="guia.html" style="color: #744210; text-decoration: underline;">📖 Leia nosso guia completo sobre como usar a calculadora</a></p>
+        </div>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>ImportaCerto © 2025 - Desenvolvido para ajudar você a importar com segurança</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
